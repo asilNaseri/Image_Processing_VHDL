@@ -1,0 +1,92 @@
+# //  ModelSim SE-64 2020.4 Oct 13 2020
+# //
+# //  Copyright 1991-2020 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  ModelSim SE-64 and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# do run.tcl
+# 100000000000
+# Model Technology ModelSim SE-64 vmap 2020.4 Lib Mapping Utility 2020.10 Oct 13 2020
+# vmap work 
+# Reading C:/modeltech64_2020.4/win64/../modelsim.ini
+# "work" maps to directory ./work. (Default mapping)
+# Model Technology ModelSim SE-64 vmap 2020.4 Lib Mapping Utility 2020.10 Oct 13 2020
+# vmap unisim 
+# Reading C:/modeltech64_2020.4/win64/../modelsim.ini
+# "unisim" maps to directory C:/modeltech64_2020.4/Vhdl_Library/unisim.
+# Model Technology ModelSim SE-64 vcom 2020.4 Compiler 2020.10 Oct 13 2020
+# Start time: 09:39:14 on Jun 06,2025
+# vcom -reportprogress 300 -2008 ../source/MyPackage.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling package MyPackage
+# End time: 09:39:14 on Jun 06,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim SE-64 vcom 2020.4 Compiler 2020.10 Oct 13 2020
+# Start time: 09:39:14 on Jun 06,2025
+# vcom -reportprogress 300 -2008 ../source/MyPackage.vhd ../source/RAM.vhd ../source/TopModule.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling package MyPackage
+# -- Loading package MATH_REAL
+# -- Compiling entity RAM
+# -- Compiling architecture Behavioral of RAM
+# -- Loading package MyPackage
+# -- Compiling entity TopModule
+# -- Compiling architecture Behavioral of TopModule
+# End time: 09:39:14 on Jun 06,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim SE-64 vcom 2020.4 Compiler 2020.10 Oct 13 2020
+# Start time: 09:39:14 on Jun 06,2025
+# vcom -reportprogress 300 -2008 ../test/TopModule_tb.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package MyPackage
+# -- Compiling entity TopModule_tb
+# -- Compiling architecture behavior of TopModule_tb
+# End time: 09:39:14 on Jun 06,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -t 100ps -vopt TopModule_tb -voptargs="+acc" -GpictureWidth=256 -GcoefWidth=8 -GpictureHeight=256 
+# Start time: 09:39:14 on Jun 06,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: ../source/TopModule.vhd(198): (vopt-3473) Component instance "KernelInst : KernelConvolver" is not bound.
+#         Region: /TopModule_tb/bbb
+# ** Warning: ../source/TopModule.vhd(211): (vopt-3473) Component instance "SobelInst : SobelFilter" is not bound.
+#         Region: /TopModule_tb/bbb
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=2.
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.mypackage
+# Loading work.topmodule_tb(behavior)#1
+# Loading ieee.math_real(body)
+# Loading work.topmodule(behavioral)#1
+# Loading work.ram(behavioral)#1
+# Loading work.ram(behavioral)#2
+# ** Warning: (vsim-3473) Component instance "KernelInst : KernelConvolver" is not bound.
+#    Time: 0 ps  Iteration: 0  Instance: /topmodule_tb/bbb File: ../source/TopModule.vhd
+# ** Warning: (vsim-3473) Component instance "SobelInst : SobelFilter" is not bound.
+#    Time: 0 ps  Iteration: 0  Instance: /topmodule_tb/bbb File: ../source/TopModule.vhd
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: lenovo  Hostname: DESKTOP-FKJK7PE  ProcessID: 8476
+#           Attempting to use alternate WLF file "./wlft636j0e".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlft636j0e
+# ** Warning: NUMERIC_STD."<": metavalue detected, returning FALSE
+#    Time: 5 ns  Iteration: 1  Instance: /topmodule_tb/bbb
+# ** Warning: NUMERIC_STD."<": metavalue detected, returning FALSE
+#    Time: 2015 ns  Iteration: 1  Instance: /topmodule_tb/bbb
